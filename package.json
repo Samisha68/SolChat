@@ -1,0 +1,20 @@
+{
+  "name": "solmate",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "programs/*"
+  ],
+  "scripts": {
+    "dev:web": "npm run dev -w web",
+    "dev:signaling": "npm run dev -w signaling",
+    "dev": "concurrently -n web,signaling -c blue,magenta \"npm run dev -w web\" \"npm run dev -w signaling\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "workspacesResolved": [
+    "signaling",
+    "web"
+  ]
+}

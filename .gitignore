@@ -1,0 +1,23 @@
+# Node
+node_modules
+.next
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.DS_Store
+.env*
+apps/web/.env*
+apps/signaling/.env*
+
+# Rust/Anchor
+**/target
+**/dist
+**/*.rs.bk
+
+# Editor
+.vscode
+.idea
+
+# Localtunnel logs
+/tmp/lt_*.log

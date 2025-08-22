@@ -1,0 +1,18 @@
+[workspace]
+members = ["programs/solmate"]
+
+[programs.localnet]
+solmate = "Fg6PaFpoGXkYsidMpWxTWq9MZ1tZrxG7iG8wG4wx2uA5"
+
+[programs.devnet]
+solmate = "Fg6PaFpoGXkYsidMpWxTWq9MZ1tZrxG7iG8wG4wx2uA5"
+
+[provider]
+cluster = "localnet"
+wallet = "~/.config/solana/id.json"
+
+[toolchain]
+anchor_version = "0.31.0"
+
+[scripts]
+# anchor test will run this if present (we'll add tests later)
